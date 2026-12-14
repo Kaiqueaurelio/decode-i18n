@@ -1,8 +1,10 @@
-craft-i18n
-==========
+Decode i18n
+===========
+
+Mantido pela Decode Analytics.
 
 
-Shared translations for the storytold Crafting Apps.
+Shared translations for the Decode apps.
 
 The apps share a lot of strings. Keeping them here means each one is translated once, and every
 app picks it up. An app can still override a shared string, or add its own, in its own catalog.
