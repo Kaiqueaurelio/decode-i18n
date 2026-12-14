@@ -1,14 +1,15 @@
 craft-i18n
 ==========
 
-<a href="https://sonarcloud.io/project/overview?id=storytold_craft-i18n"><img alt="Scanned by SonarCloud" src="https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&logo=sonarqubecloud&logoColor=white"></a>
 
 Shared translations for the storytold Crafting Apps.
 
 The apps share a lot of strings. Keeping them here means each one is translated once, and every
 app picks it up. An app can still override a shared string, or add its own, in its own catalog.
 
-## What's here
+# Decode i18n
+
+Mantido pela Decode Analytics. Traduções compartilhadas da suíte Decode.
 
 | Path | What |
 |---|---|
@@ -55,7 +56,7 @@ line.
 
 Your language isn't in `locales/` yet? You can start it yourself. Partial work is welcome, so the
 first PR can be as small as you like. If you'd rather not open a PR, [request the
-language](https://github.com/storytold/craft-i18n/issues/new?template=new-language.yml) instead.
+language](https://github.com/Kaiqueaurelio/decode-i18n/issues/new?template=new-language.yml) instead.
 
 1. **Pick the locale code.** Use lowercase [BCP 47](https://www.rfc-editor.org/info/bcp47): the
    language (`eo`, `ga`, `fa`), then a script or region only when it matters (`pt-br`, `zh-hans`,
